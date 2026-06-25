@@ -15,4 +15,13 @@ export default defineConfig({
   nitro: {
     preset: "netlify",
   },
+  vite: {
+    ssr: {
+      noExternal: [
+        '@tanstack/react-query',
+        '@tanstack/react-router',
+        'framer-motion',
+      ],
+    },
+  },
 });
